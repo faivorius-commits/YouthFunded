@@ -51,7 +51,7 @@ const eventMedia: Record<string, EventMedia> = {
   
   "workshop-visit-aisyiyah-tahfidz-quran-orphanage": {
     photos: Array.from(
-      { length: 3 },
+      { length: 12 },
       (_, index) => `/event3-doc${index + 1}.jpg`
     ),
   },
