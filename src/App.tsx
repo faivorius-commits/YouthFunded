@@ -101,7 +101,7 @@ function Home() {
               Discover YouthFunded <span>↗</span>
             </a>
 
-            <a className="text-link" href="/events#support-our-cause">
+            <a className="text-link" href="/events#support-cause-content">
               Shop for a Cause🛍️ →
             </a>
           </div>
