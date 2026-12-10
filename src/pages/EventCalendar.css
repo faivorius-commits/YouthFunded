@@ -1,7 +1,8 @@
 
 .event-calendar-section {
   width: 100%;
-  padding: 72px 24px;
+  padding: 48px 24px 28px;
+  border-bottom: 1px solid rgba(38, 54, 74, 0.17);
   color: #c8929e;
   font-family: "Fredoka", sans-serif;
 }
