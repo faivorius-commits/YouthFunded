@@ -585,7 +585,25 @@ function App() {
     
   const path =
     window.location.pathname.replace(/\/+$/, "") || "/";
+useEffect(() => {
+  if (showIntro) return;
 
+  const hash = window.location.hash;
+  if (!hash) return;
+
+  const timer = window.setTimeout(() => {
+    const target = document.getElementById(
+      decodeURIComponent(hash.slice(1))
+    );
+
+    target?.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  }, 300);
+
+  return () => window.clearTimeout(timer);
+}, [showIntro, path]);
   let page: React.ReactNode;
 
   if (path.startsWith("/events/")) {
