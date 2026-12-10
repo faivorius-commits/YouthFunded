@@ -301,7 +301,7 @@
 
 @media (max-width: 760px) {
   .event-calendar-section {
-    padding: 48px 16px;
+    padding: 30px 16px 22px;
   }
 
   .event-calendar-layout {
