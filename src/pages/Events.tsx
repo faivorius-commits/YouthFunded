@@ -136,10 +136,10 @@ return (
 
           <div className="support-cause-info">
             <span className="support-cause-tag">
-              🌳 SHOP FOR A CAUSE WITH YOUTH FUNDED! 🌳
+              YouthFunded Pre-Orders Are Open!
             </span>
 
-            <h3>YouthFunded Pre-Orders Are Open!</h3>
+            <h3>🌳 SHOP FOR A CAUSE WITH YOUTH FUNDED! 🌳</h3>
 
             <p>
               Be part of something meaningful through our
@@ -152,7 +152,14 @@ return (
             <div className="support-cause-details">
               <div>
                 <strong>Available Merchandise</strong>
-                <p>Totebags, T-shirts, Notebooks & Bundles</p>
+                <p>
+Tote Bag — Rp55.000
+T-Shirt — Rp110.00
+Notebook — Rp28.000
+
+✨ Special Bundle Deals:
+Bundle 1 (1 Tote Bag + 2 Notebooks) — Rp100.000
+Bundle 2 (1 T-Shirt + 2 Notebooks) — Rp155.000</p>
               </div>
 
               <div>
