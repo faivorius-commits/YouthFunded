@@ -102,7 +102,7 @@ function Home() {
             </a>
 
             <a className="text-link" href="/events#support-cause-content">
-              Shop for a Cause🛍️ →
+              Buy Our Merchandise🛍️ →
             </a>
           </div>
 
