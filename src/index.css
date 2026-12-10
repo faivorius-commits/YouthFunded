@@ -6080,8 +6080,8 @@ transform: none;
 .support-cause {
   position: relative;
   z-index: 2;
-  margin-top: 85px;
-  padding: 65px 0;
+  margin-top: 22px;
+  padding: 28px 0 45px;
   border-top: none;
 }
 
@@ -6221,8 +6221,8 @@ transform: none;
 
 @media (max-width: 768px) {
   .support-cause {
-    margin-top: 55px;
-    padding: 45px 0;
+    margin-top: 18px;
+    padding: 22px 0 35px;
   }
 
   .support-cause-heading {
