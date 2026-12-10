@@ -6241,7 +6241,11 @@ transform: none;
   }
 
   .support-cause-poster {
-    max-width: 100%;
+  overflow: hidden;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
   }
 
   .support-cause-info h3 {
