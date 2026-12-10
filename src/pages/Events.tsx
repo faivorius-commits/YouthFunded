@@ -135,9 +135,7 @@ return (
             <h3>🌳 SHOP FOR A CAUSE WITH YOUTH FUNDED! 🌳</h3>
 
             <p>
-              Be part of something meaningful through our
-              exclusive merchandise collection. From totebags
-              and notebooks to T-shirts, every purchase is
+              Every purchase is
               an opportunity to support our cause and spread
               awareness about environmental conservation.
             </p>
@@ -156,7 +154,7 @@ Bundle 2 (1 T-Shirt + 2 Notebooks) — Rp155.000<br /> </p>
               </div>
 
               <div>
-                <strong>How to Order</strong>
+               <strong>How to Order</strong>
                 <p>Contact our team or visit the order link below.</p>
               </div>
 
