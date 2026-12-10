@@ -101,8 +101,8 @@ function Home() {
               Discover YouthFunded <span>↗</span>
             </a>
 
-            <a className="text-link" href="/mission">
-              Explore our purpose →
+            <a className="text-link" href="https://www.youthfunded.cloud/events#support-our-cause">
+              Shop for a Cause🛍️ →
             </a>
           </div>
 
