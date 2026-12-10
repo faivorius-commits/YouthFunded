@@ -115,7 +115,9 @@ return (
   <EventCalendar />
   
       {/* Support Our Cause */}
-      <section className="support-cause"> 
+      <section className="support-cause"
+        id="support-cause-content"
+        className="support-cause"> 
 
         <div className="support-cause-content">
           <div className="support-cause-poster">
