@@ -115,16 +115,7 @@ return (
   <EventCalendar />
   
       {/* Support Our Cause */}
-      <section className="support-cause">
-        <div className="support-cause-heading">
-          <p className="section-label">Support Our Cause</p>
-          <h2></h2>
-          <p>
-            Small actions can create meaningful change.
-            Support our initiatives through our exclusive
-            fundraising merchandise!
-          </p>
-        </div>
+      <section className="support-cause"> 
 
         <div className="support-cause-content">
           <div className="support-cause-poster">
@@ -153,13 +144,13 @@ return (
               <div>
                 <strong>Available Merchandise</strong>
                 <p>
-Tote Bag — Rp55.000
-T-Shirt — Rp110.00
-Notebook — Rp28.000
+Tote Bag — Rp55.000 <br />
+T-Shirt — Rp110.00 <br />
+Notebook — Rp28.000 <br />
 
-✨ Special Bundle Deals:
-Bundle 1 (1 Tote Bag + 2 Notebooks) — Rp100.000
-Bundle 2 (1 T-Shirt + 2 Notebooks) — Rp155.000</p>
+✨ Special Bundle Deals: <br />
+Bundle 1 (1 Tote Bag + 2 Notebooks) — Rp100.000 <br />
+Bundle 2 (1 T-Shirt + 2 Notebooks) — Rp155.000<br /> </p>
               </div>
 
               <div>
