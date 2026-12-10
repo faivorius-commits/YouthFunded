@@ -6082,7 +6082,7 @@ transform: none;
   z-index: 2;
   margin-top: 85px;
   padding: 65px 0;
-  border-top: 1px solid rgba(38, 54, 74, 0.15);
+  border-top: none;
 }
 
 .support-cause-heading {
