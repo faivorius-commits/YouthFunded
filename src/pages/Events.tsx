@@ -127,7 +127,7 @@ return (
 
           <div className="support-cause-info"
             id="support-cause-content"
-            className="support-cause">
+        >
              <span className="support-cause-tag">
               YouthFunded Pre-Orders Are Open!
             </span>
