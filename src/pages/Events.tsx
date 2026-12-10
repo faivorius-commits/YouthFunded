@@ -113,6 +113,82 @@ return (
 
   {/* Calendar */}
   <EventCalendar />
+  
+      {/* Support Our Cause */}
+      <section className="support-cause">
+        <div className="support-cause-heading">
+          <p className="section-label">Support Our Cause</p>
+          <h2></h2>
+          <p>
+            Small actions can create meaningful change.
+            Support our initiatives through our exclusive
+            fundraising merchandise!
+          </p>
+        </div>
+
+        <div className="support-cause-content">
+          <div className="support-cause-poster">
+            <img
+              src="/prevent-forest-fire-fundraising-poster.jpg"
+              alt="YouthFunded Pre-Order Fundraising Merchandise"
+            />
+          </div>
+
+          <div className="support-cause-info">
+            <span className="support-cause-tag">
+              🌳 SHOP FOR A CAUSE WITH YOUTH FUNDED! 🌳
+            </span>
+
+            <h3>YouthFunded Pre-Orders Are Open!</h3>
+
+            <p>
+              Be part of something meaningful through our
+              exclusive merchandise collection. From totebags
+              and notebooks to T-shirts, every purchase is
+              an opportunity to support our cause and spread
+              awareness about environmental conservation.
+            </p>
+
+            <div className="support-cause-details">
+              <div>
+                <strong>Available Merchandise</strong>
+                <p>Totebags, T-shirts, Notebooks & Bundles</p>
+              </div>
+
+              <div>
+                <strong>How to Order</strong>
+                <p>Contact our team or visit the order link below.</p>
+              </div>
+
+              <div>
+                <strong>Contact Person</strong>
+                <p>Kristy</p>
+              </div>
+            </div>
+
+            <div className="support-cause-actions">
+              <a
+                href="https://forms.gle/u8Y1fADjbv1ZfZ3r5"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="support-order-button"
+              >
+                ORDER NOW ↗
+              </a>
+
+              <a
+                href="https://wa.me/6285900068660"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="support-contact-button"
+              >
+                CONTACT US
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+  
 </section>
 );
 }
