@@ -34,11 +34,10 @@ export const events: YouthFundedEvent[] = [
   description:
     "A meaningful visit to Aisyiyah Tahfidz Quran Orphanage on November 1, 2026, as part of YouthFunded's commitment to creating positive social impact. This event highlights the importance of compassion, community engagement, and supporting children through meaningful connections and shared experiences.",
   details: [
-    "On November 1, 2026, YouthFunded visited Aisyiyah Tahfidz Quran Orphanage as part of its community engagement initiative. The visit focused on creating a welcoming environment where the children could participate, interact, and enjoy meaningful activities together. 🧩✨",
-    "Before the visit, the Events Division prepared several ice-breaking activities and collected materials needed for the games, including A4 paper and ping-pong balls. These preparations helped ensure that each activity could be carried out smoothly.",
-    "One of the main activities was a ball relay game, where participants were divided into three groups. The game encouraged teamwork, communication, and active participation. 🎈",
-    "Another activity was a word-based guessing game featuring prompts such as sewing, dancing, praying, riding a horse, eating, and other everyday actions. Participants had the opportunity to express themselves through gestures, creativity, and collaboration.",
-    "Beyond the games themselves, the visit was an opportunity to build connections, share laughter, and create positive memories. It reflected the importance of community involvement through simple yet meaningful interactions.",
+    "🗓️💸 On November 1st, 2026. YouthFunded brought this spirit to Panti Asuhan Aisyiyah for a day filled with laughter, meaningful conversations, and moments of connection.",
+    "Beyond the activities and shared experiences, this visit gave us the chance to learn, connect, and appreciate the joy that comes from giving back. 📚🎁😁",
+    "This day wouldn’t have been possible without the generous support of our partners, INIFA, Evermos, and PT Sinar Inti Maju. Thank you for being part of this initiative and helping us turn good intentions into meaningful action. 👏🏻",
+    "We believe that every young person has the potential to create change. And sometimes, the biggest impact begins with one small act of kindness.",
     "YouthFunded extends its appreciation to everyone who contributed their time, effort, and resources to make this visit possible. 🤍"
   ],
 },
