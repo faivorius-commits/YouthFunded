@@ -90,7 +90,7 @@ export const events: YouthFundedEvent[] = [
   title: "YouthFunded Merchandise Pre-Order Campaign",
   image: "/merchandise-preorder.jpg",
   date: "2026",
-  place: "Online Merchandise Pre-Order",
+  place: "Online Pre-Order & Offline Booth",
   description:
     "An exclusive merchandise fundraising campaign by YouthFunded, featuring environmentally themed tote bags, T-shirts, and notebooks to promote forest conservation and wildlife protection.",
   details: [
