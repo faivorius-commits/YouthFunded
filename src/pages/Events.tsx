@@ -37,6 +37,27 @@ return (
   <section className="events-carousel">
 
   <article className="event-card">
+    <img src="/event5-doc1.jpg"
+      alt="YouthFunded Merchandise"
+    /> <div className="event-content">
+      <h3>YouthFunded Merchandise Pre-Order</h3>
+      <p> A fundraising merchandise initiative by YouthFunded featuring exclusive tote bags, T-shirts, and notebooks. </p>
+      <div className="event-meta">
+        <p> <strong>Date:</strong> December 2026 </p>
+        <p>
+          <strong>Place:</strong> Online & Offline Bazar
+        </p>
+      </div>
+      <a
+        className="event-read-more"
+        href="/events/merchandise-open-pre-order"  >
+        Read More <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </article>
+    
+
+  <article className="event-card">
     <img src="/event4-doc1.jpg"
       alt="YouthFunded visit to National Global School"
     /> <div className="event-content">
