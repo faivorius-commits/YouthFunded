@@ -64,7 +64,7 @@ export const events: YouthFundedEvent[] = [
     {
     slug: "national-global-school-visit",
     title: "YouthFunded Visit to National Global School",
-    image: "/event3-doc1.jpg",
+    image: "/event4-doc1.jpg",
     date: "November 7, 2026",
     place: "National Global School",
     description:
@@ -83,6 +83,35 @@ export const events: YouthFundedEvent[] = [
       "Here's to empowering young people, building meaningful connections, and creating a more impactful future together!✨"
     ],
   },
+
+
+{
+  slug: "merchandise-open-pre-order",
+  title: "YouthFunded Merchandise Pre-Order Campaign",
+  image: "/merchandise-preorder.jpg",
+  date: "2026",
+  place: "Online Merchandise Pre-Order",
+  description:
+    "An exclusive merchandise fundraising campaign by YouthFunded, featuring environmentally themed tote bags, T-shirts, and notebooks to promote forest conservation and wildlife protection.",
+  details: [
+    "YouthFunded introduces an exclusive merchandise pre-order campaign inspired by the message 'Let the Forest Breathe.' This initiative combines creative merchandise with environmental awareness, highlighting the importance of protecting forests and preserving wildlife.🌳💚",
+
+    "The collection features a variety of environmentally themed products, including reusable tote bags, exclusive graphic T-shirts, and illustrated notebooks. Each product showcases creative designs inspired by wildlife conservation and forest fire prevention.🐨",
+
+    "Customers can choose from individual merchandise items or special bundle packages, offering different combinations of products at exclusive prices.",
+
+    "The available merchandise includes tote bags starting from Rp40,000, T-shirts starting from Rp110,000, and notebooks starting from Rp28,000.",
+
+    "Special merchandise bundles are also available, including Bundle 1 (1 Tote Bag + 2 Notebooks) for Rp100,000 and Bundle 2 (1 T-Shirt + 2 Notebooks) for Rp155,000.",
+
+    "Beyond the merchandise itself, this campaign aims to encourage greater environmental awareness and inspire young people to take an active interest in forest conservation, wildlife protection, and preventing forest fires.",
+
+    "Through creativity and community participation, YouthFunded hopes to turn a simple merchandise collection into a meaningful reminder that protecting nature starts with collective awareness and action.",
+
+    "Let the Forest Breathe. Together, we can inspire change and create a greener future!🌱✨"
+  ],
+},
+
   
   // Add new events below this line.
 ];
