@@ -45,7 +45,7 @@ return (
       <div className="event-meta">
         <p> <strong>Date:</strong> December 2026 </p>
         <p>
-          <strong>Place:</strong> Online & Offline Bazar
+          <strong>Place:</strong> Online & Offline Booth
         </p>
       </div>
       <a
