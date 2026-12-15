@@ -62,6 +62,13 @@ const eventMedia: Record<string, EventMedia> = {
       (_, index) => `/event4-doc${index + 1}.jpg`
     ),
   },
+  
+  "merchandise-open-pre-order": {
+    photos: Array.from(
+      { length: 4 },
+      (_, index) => `/event5-doc${index + 1}.jpg`
+      ),
+  },
 
   /*
    * Contoh event lain:
