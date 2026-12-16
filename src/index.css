@@ -6315,3 +6315,24 @@ transform: none;
   .purpose-preview {
     padding-top: 20px;
   }
+
+.purpose-card > p,
+.purpose-card-content p {
+  margin: 18px 0 0;
+  color: #435568;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+  text-align: left;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .purpose-card > p,
+  .purpose-card-content p {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 18px;
+  }
+}
