@@ -6308,3 +6308,10 @@ transform: none;
     font-size: 0.8rem;
   }
 }
+  .about-section {
+    padding-bottom: 20px;
+  }
+
+  .purpose-preview {
+    padding-top: 20px;
+  }
