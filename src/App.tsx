@@ -465,10 +465,10 @@ function Home() {
           </div>
         </div>
       </section>
-       {/* INSTAGRAM FEATURED POST */}
+       
+
 <section className="instagram-feature-section">
   <article className="instagram-post">
-
     <div className="instagram-post-header">
       <div className="instagram-avatar">i</div>
       <div className="instagram-account">
