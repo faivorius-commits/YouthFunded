@@ -226,8 +226,6 @@ function Home() {
           <p>Raised & Donated to Elephant Conservation</p>
         </div>
       </section>
-           
-          <SectionLabel>ABOUT US</SectionLabel>
 
           <h2>
             Meet <span>YouthFunded.</span>
@@ -246,10 +244,6 @@ function Home() {
             responsible habits, and approach their future
             with greater confidence.
           </p>
-
-          <a className="text-link" href="/media">
-            Contact us! <span>→</span>
-          </a>
         </div>
       </section>
 
