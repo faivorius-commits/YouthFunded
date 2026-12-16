@@ -465,39 +465,7 @@ function Home() {
           </div>
         </div>
       </section>
-    </main>
-  );
-}
-
-/* ========================================
-   PLACEHOLDER PAGES
-======================================== */
-
-function PlaceholderPage({
-  number,
-  label,
-  title,
-  description,
-}: {
-  number: string;
-  label: string;
-  title: string;
-  description: string;
-}) {
-  return (
-    <main className="section-pad">
-      <section className="section-heading">
-        <div>
-          <SectionLabel>
-            {number} — {label}
-          </SectionLabel>
-
-          <h2>{title}</h2>
-          <p>{description}</p>
-        </div>
-      </section>
-
-      {/* INSTAGRAM FEATURED POST */}
+       {/* INSTAGRAM FEATURED POST */}
 <section className="instagram-feature-section">
   <article className="instagram-post">
 
@@ -558,8 +526,37 @@ function PlaceholderPage({
 
   </article>
 </section>
-             
-      
+    </main>
+  );
+}
+
+/* ========================================
+   PLACEHOLDER PAGES
+======================================== */
+
+function PlaceholderPage({
+  number,
+  label,
+  title,
+  description,
+}: {
+  number: string;
+  label: string;
+  title: string;
+  description: string;
+}) {
+  return (
+    <main className="section-pad">
+      <section className="section-heading">
+        <div>
+          <SectionLabel>
+            {number} — {label}
+          </SectionLabel>
+
+          <h2>{title}</h2>
+          <p>{description}</p>
+        </div>
+      </section> 
     </main>
   );
 }
