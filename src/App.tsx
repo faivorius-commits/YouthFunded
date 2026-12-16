@@ -495,10 +495,10 @@ function Home() {
     </a>
 
     <div className="instagram-post-actions">
-      <span className="instagram-like">♥ <small>8.049</small></span>
-      <span>🗨️ <small>1</small></span>
-      <span>⟳ <small>99</small></span>
-      <span>⌲</span>
+      <span className="instagram-like">♡<small>8.049</small></span>
+      <span>▢<small>1</small></span>
+      <span>⟳<small>99</small></span>
+      <span>➤</span>
       <span className="instagram-bookmark">♧</span>
     </div>
 
