@@ -6255,3 +6255,56 @@ transform: none;
 #support-cause-content {
   scroll-margin-top: 100px;
 }
+/* YOUTHFUNDED ACHIEVEMENTS */
+
+.impact-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 65px 8%;
+  background: var(--paper);
+  border-top: 1px solid #e8dfd0;
+  border-bottom: 1px solid #e8dfd0;
+  text-align: center;
+}
+
+.impact-stat {
+  flex: 1;
+}
+
+.impact-stat h2 {
+  margin: 0 0 10px;
+  color: #d87f8c;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.impact-stat p {
+  margin: 0;
+  color: #51483f;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.impact-divider {
+  width: 1px;
+  height: 65px;
+  background: #d5c7ad;
+}
+
+@media (max-width: 600px) {
+  .impact-stats {
+    gap: 25px;
+    padding: 45px 6%;
+  }
+
+  .impact-stat h2 {
+    font-size: 2rem;
+  }
+
+  .impact-stat p {
+    font-size: 0.8rem;
+  }
+}
