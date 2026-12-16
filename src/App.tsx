@@ -222,7 +222,7 @@ function Home() {
         <div className="impact-divider" />
 
         <div className="impact-stat">
-          <h2>IDR 10M+</h2>
+          <h2>IDR 50M+</h2>
           <p>Raised & Donated to Elephant Conservation</p>
         </div>
       </section>
@@ -462,6 +462,72 @@ function Home() {
                 Founder, President (2025-2026), Advisor (2026-Present), YouthFunded
               </strong>
             </div>
+
+            
+{/* INSTAGRAM FEATURED POST */}
+<section className="instagram-feature-section">
+  <article className="instagram-post">
+
+    <div className="instagram-post-header">
+      <div className="instagram-avatar">i</div>
+      <div className="instagram-account">
+        <strong>
+          infipop.id <span className="verified">✓</span>
+        </strong>
+        <small>dan 2 lainnya</small>
+      </div>
+      <span className="instagram-more">•••</span>
+    </div>
+
+    <div className="instagram-audio">
+      ♫ Taylor Swift · You're On Your Own, Kid
+    </div>
+
+    <a href="https://www.instagram.com/p/DfWq6QyGdga/"
+       target="_blank"
+       rel="noopener noreferrer">
+      <img
+        className="instagram-post-image"
+        src="/images/infipop-nadine-osn.jpg"
+        alt="Infipop feature about Nadine Andini Wirawan"
+      />
+    </a>
+
+    <div className="instagram-post-actions">
+      <span className="instagram-like">♥ <small>8.049</small></span>
+      <span>♡ <small>1</small></span>
+      <span>⟳ <small>99</small></span>
+      <span>➤</span>
+      <span className="instagram-bookmark">♧</span>
+    </div>
+
+    <div className="instagram-liked-by">
+      Disukai oleh <strong>youthfunded</strong> dan lainnya
+    </div>
+
+    <div className="instagram-caption">
+      <p>
+        <strong>infipop.id</strong> Nadine Andini Wirawan,
+        siswi SMAS Tunas Muda Jakarta, meraih medali emas
+        OSN bidang Ekonomi 2026 yang finalnya digelar di
+        Malang pada September lalu. Ia menjadi satu dari
+        lima peraih emas di bidang itu, setelah tahun
+        sebelumnya meraih perunggu di ajang yang sama.
+      </p>
+    </div>
+
+    <a className="instagram-view-post"
+       href="https://www.instagram.com/p/DfWq6QyGdga/"
+       target="_blank"
+       rel="noopener noreferrer">
+      View original post ↗
+    </a>
+
+  </article>
+</section>
+             
+
+             
           </div>
         </div>
       </section>
