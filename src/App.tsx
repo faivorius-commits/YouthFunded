@@ -515,6 +515,24 @@ function Home() {
         lima peraih emas di bidang itu, setelah tahun
         sebelumnya meraih perunggu di ajang yang sama.
       </p>
+
+       <p>
+    Tak hanya itu, Nadine juga menjadi penanggung jawab
+    penggalangan dana konservasi Gajah Sumatra lewat
+    YouthFunded, yang digarap bersama Tusk Force dan
+    sekitar 50 anggota tim. Mereka menjual kaus,
+    gantungan kunci, serta produk makanan dan minuman,
+    dan mengumpulkan Rp10 juta untuk konservasi di
+    Way Kambas, Lampung.
+  </p>
+
+  <p>Salut bangett 🤩</p>
+
+  <p>📷: Nadine Andini, wwf.id</p>
+
+  <p className="instagram-hashtags">
+    #Editorial #PopYouthGrowth
+  </p>
     </div>
 
     <a className="instagram-view-post"
