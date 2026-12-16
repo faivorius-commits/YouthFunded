@@ -210,6 +210,23 @@ function Home() {
         </div>
 
         <div className="about-copy">
+
+              {/* YOUTHFUNDED ACHIEVEMENTS */}
+
+      <section className="impact-stats">
+        <div className="impact-stat">
+          <h2>300+</h2>
+          <p>Children Taught</p>
+        </div>
+
+        <div className="impact-divider" />
+
+        <div className="impact-stat">
+          <h2>IDR 10M+</h2>
+          <p>Raised & Donated to Elephant Conservation</p>
+        </div>
+      </section>
+           
           <SectionLabel>ABOUT US</SectionLabel>
 
           <h2>
