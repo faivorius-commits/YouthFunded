@@ -461,10 +461,43 @@ function Home() {
               <strong>
                 Founder, President (2025-2026), Advisor (2026-Present), YouthFunded
               </strong>
-            </div>
+            </div>       
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
 
-            
-{/* INSTAGRAM FEATURED POST */}
+/* ========================================
+   PLACEHOLDER PAGES
+======================================== */
+
+function PlaceholderPage({
+  number,
+  label,
+  title,
+  description,
+}: {
+  number: string;
+  label: string;
+  title: string;
+  description: string;
+}) {
+  return (
+    <main className="section-pad">
+      <section className="section-heading">
+        <div>
+          <SectionLabel>
+            {number} — {label}
+          </SectionLabel>
+
+          <h2>{title}</h2>
+          <p>{description}</p>
+        </div>
+      </section>
+
+      {/* INSTAGRAM FEATURED POST */}
 <section className="instagram-feature-section">
   <article className="instagram-post">
 
@@ -526,42 +559,7 @@ function Home() {
   </article>
 </section>
              
-
-             
-          </div>
-        </div>
-      </section>
-    </main>
-  );
-}
-
-/* ========================================
-   PLACEHOLDER PAGES
-======================================== */
-
-function PlaceholderPage({
-  number,
-  label,
-  title,
-  description,
-}: {
-  number: string;
-  label: string;
-  title: string;
-  description: string;
-}) {
-  return (
-    <main className="section-pad">
-      <section className="section-heading">
-        <div>
-          <SectionLabel>
-            {number} — {label}
-          </SectionLabel>
-
-          <h2>{title}</h2>
-          <p>{description}</p>
-        </div>
-      </section>
+      
     </main>
   );
 }
