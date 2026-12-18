@@ -6,6 +6,11 @@ type Member = {
   image: string;
 };
 
+type Division = {
+  name: string;
+  members: Member[];
+};
+
 const founder: Member = {
   name: "Nadine Andini Wirawan",
   role: "Founder",
@@ -19,13 +24,13 @@ const overallHeads: Member[] = [
     image: "/images/clara.jpg",
   },
   {
-    name: "Rafaela Miracle Jade Emmanuel Suwignyo ",
+    name: "Rafaela Miracle Jade Emmanuel Suwignyo",
     role: "Overall Head",
     image: "/images/jade.jpg",
   },
 ];
 
-const divisions = [
+const divisions: Division[] = [
   {
     name: "Creative",
     members: [
@@ -35,7 +40,7 @@ const divisions = [
       { name: "Gwynne Calia Tan", role: "Member", image: "/images/gwynne.jpg" },
       { name: "Lauryn Suganda", role: "Member", image: "/images/lauryn.jpg" },
       { name: "Andrea Aiko Annabelle", role: "Member", image: "/images/andrea.jpg" },
-      { name: "Malika Shafira Ricko ", role: "Member", image: "/images/malika.jpg" },
+      { name: "Malika Shafira Ricko", role: "Member", image: "/images/malika.jpg" },
       { name: "Cresentia Kelyn", role: "Member", image: "/images/cresentia.jpg" },
       { name: "Patricia Renata Santana", role: "Member", image: "/images/patricia.jpg" },
       { name: "Stevanie Elaine Suwardi", role: "Member", image: "/images/stevanie.jpg" },
@@ -44,12 +49,11 @@ const divisions = [
       { name: "Naureen Aisha Rinaldi", role: "Member", image: "/images/naureen.jpg" },
     ],
   },
-
   {
     name: "Academics",
     members: [
       { name: "Alliyah Paelongan", role: "Head", image: "/images/alliyah.jpg" },
-      { name: "Franzeska Dominique Gresia Srikandi" , role: "Co-Head", image: "/images/franzeska.jpg" },
+      { name: "Franzeska Dominique Gresia Srikandi", role: "Co-Head", image: "/images/franzeska.jpg" },
       { name: "Vanessa Priyono", role: "Member", image: "/images/vanessa.jpg" },
       { name: "Bianca Hendrata", role: "Member", image: "/images/bianca.jpg" },
       { name: "Nadeline Sutandjati", role: "Member", image: "/images/nadeline.jpg" },
@@ -59,7 +63,7 @@ const divisions = [
       { name: "Darren Harold Tjandra", role: "Member", image: "/images/darren.jpg" },
       { name: "Syalomita Annabelle Aditya", role: "Member", image: "/images/syalomita.jpg" },
       { name: "Qur'ane Chelseameida Sofia", role: "Member", image: "/images/qur'ane.jpg" },
-      { name: "Rayyan Othman Haniyoto", role: "Member", image: "/images/rayyan.jpg" }, 
+      { name: "Rayyan Othman Haniyoto", role: "Member", image: "/images/rayyan.jpg" },
     ],
   },
   {
@@ -79,7 +83,7 @@ const divisions = [
     name: "Events",
     members: [
       { name: "Priscila Langit Kuncoro", role: "Head", image: "/images/priscila.jpg" },
-      { name: "Leonetta Jocelyn Akimi ", role: "Member", image: "/images/leonetta.jpg" },
+      { name: "Leonetta Jocelyn Akimi", role: "Member", image: "/images/leonetta.jpg" },
       { name: "Kezia Aurelia Wijaya", role: "Member", image: "/images/kezia.jpg" },
       { name: "Josevin Anastasya Tanuwijaya", role: "Member", image: "/images/josevin.jpg" },
       { name: "Fiona Michelle Setiawan", role: "Member", image: "/images/fiona.jpg" },
@@ -101,31 +105,22 @@ const divisions = [
     name: "Technology",
     members: [
       { name: "Ainiya Faida Haura", role: "Member", image: "/images/ainiya.jpg" },
-      { name: "Avenessha Maria", role: "Member", image: "/images/avenessha.jpg" }, 
+      { name: "Avenessha Maria", role: "Member", image: "/images/avenessha.jpg" },
     ],
   },
 ];
 
 function MemberCard({ member }: { member: Member }) {
   return (
-    <article className="yf-member-card">
+    <div className="yf-member-card">
       <div className="yf-member-photo">
-        <img
-          src={member.image}
-          alt={member.name}
-          loading="lazy"
-          onError={(event) => {
-            event.currentTarget.style.visibility = "hidden";
-          }}
-        />
-        <span className="yf-photo-placeholder">YF</span>
+        <img src={member.image} alt={member.name} />
       </div>
-
       <div className="yf-member-info">
         <h3>{member.name}</h3>
         <p>{member.role}</p>
       </div>
-    </article>
+    </div>
   );
 }
 
@@ -133,53 +128,68 @@ function Team() {
   return (
     <main className="yf-team-page">
       <section className="yf-team-heading">
-        <p className="section-label"> YOUTHFUNDED · OUR TEAMS </p>
+        <p>YOUTHFUNDED · OUR TEAMS</p>
         <h1>Meet The Crew</h1>
-       <p className="yf-team-subtitle">  </p> 
       </section>
 
-      <section className="yf-team-leadership">
-        <p className="section-label">01 — FOUNDER</p>
+      <section className="yf-founder-section">
+        <MemberCard member={founder} />
+      </section>
 
-        <div className="yf-founder-wrap">
-          <MemberCard member={founder} />
-        </div>
-
-        <div className="yf-overall-heading">
-          <p className="section-label">02 — OVERALL LEADERSHIP</p>
-          <h2>Overall Heads</h2>
-        </div>
-
-        <div className="yf-overall-grid">
-          {overallHeads.map((member, index) => (
-            <MemberCard key={`${member.role}-${index}`} member={member} />
+      <section className="yf-overall-section">
+        <div className="yf-member-grid yf-overall-grid">
+          {overallHeads.map((member) => (
+            <MemberCard key={member.name} member={member} />
           ))}
         </div>
       </section>
 
-      <section className="yf-team-divisions">
-        <div className="yf-division-heading">
-          <p className="section-label">03 — OUR DIVISIONS</p>
-          <h2>Meet the Divisions</h2>
-        </div>
+      <section className="yf-divisions-section">
+        {divisions.map((division, index) => {
+          const head = division.members.find(
+            (member) => member.role === "Head"
+          );
 
-        {divisions.map((division, index) => (
-          <section className="yf-division" key={division.name}>
-            <div className="yf-division-title">
-              <span>{String(index + 1).padStart(2, "0")}</span>
-              <h3>{division.name}</h3>
-            </div>
+          const coHeads = division.members.filter(
+            (member) => member.role === "Co-Head"
+          );
 
-            <div className="yf-member-grid">
-              {division.members.map((member, memberIndex) => (
-                <MemberCard
-                  key={`${division.name}-${memberIndex}`}
-                  member={member}
-                />
-              ))}
-            </div>
-          </section>
-        ))}
+          const members = division.members.filter(
+            (member) =>
+              member.role !== "Head" && member.role !== "Co-Head"
+          );
+
+          return (
+            <section className="yf-division" key={division.name}>
+              <div className="yf-division-title">
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <h3>{division.name}</h3>
+              </div>
+
+              {head && (
+                <div className="yf-division-head">
+                  <MemberCard member={head} />
+                </div>
+              )}
+
+              {coHeads.length > 0 && (
+                <div className="yf-cohead-grid">
+                  {coHeads.map((member) => (
+                    <MemberCard key={member.name} member={member} />
+                  ))}
+                </div>
+              )}
+
+              {members.length > 0 && (
+                <div className="yf-member-grid">
+                  {members.map((member) => (
+                    <MemberCard key={member.name} member={member} />
+                  ))}
+                </div>
+              )}
+            </section>
+          );
+        })}
       </section>
     </main>
   );
