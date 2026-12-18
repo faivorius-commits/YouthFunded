@@ -6463,3 +6463,58 @@ transform: none;
     border-right: 0;
   }
 }
+/* Division Head */
+.yf-division-head {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.yf-division-head .yf-member-card {
+  width: 100%;
+  max-width: 320px;
+}
+
+.yf-division-head .yf-member-info h3 {
+  font-size: 21px;
+}
+
+/* Co-Head */
+.yf-cohead-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.yf-cohead-grid .yf-member-card {
+  width: 100%;
+  max-width: 260px;
+}
+
+/* Members */
+.yf-division .yf-member-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 760px) {
+  .yf-division-head .yf-member-card {
+    max-width: 280px;
+  }
+
+  .yf-division-head .yf-member-info h3 {
+    font-size: 18px;
+  }
+
+  .yf-cohead-grid {
+    gap: 14px;
+  }
+
+  .yf-division .yf-member-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
