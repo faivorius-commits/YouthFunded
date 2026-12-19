@@ -20,12 +20,12 @@ const founder: Member = {
 const overallHeads: Member[] = [
   {
     name: "Clara Victoria Tjokro",
-    role: "Overall Head",
+    role: "Co-Founder",
     image: "/images/clara.jpg",
   },
   {
     name: "Rafaela Miracle Jade Emmanuel Suwignyo",
-    role: "Overall Head",
+    role: "Co-Founder",
     image: "/images/jade.jpg",
   },
 ];
