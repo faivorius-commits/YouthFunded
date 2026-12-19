@@ -112,129 +112,133 @@ const divisions: Division[] = [
 
 function MemberCard({ member }: { member: Member }) {
   return (
-    <div className="yf-member-card">
+    <article className="yf-member-card">
       <div className="yf-member-photo">
-        <img src={member.image} alt={member.name} />
+        <img src={member.image} alt={member.name} loading="lazy" />
       </div>
 
       <div className="yf-member-info">
         <h3>{member.name}</h3>
         <p>{member.role}</p>
       </div>
-    </div>
+    </article>
   );
 }
 
-function DivisionCarousel() {
-  const [activeDivision, setActiveDivision] = React.useState(0);
-  const [activeMember, setActiveMember] = React.useState(0);
-  const [touchStart, setTouchStart] = React.useState<number | null>(null);
+function MemberSwipe({ members }: { members: Member[] }) {
+  const [activeIndex, setActiveIndex] = React.useState(0);
+  const touchStart = React.useRef<number | null>(null);
 
-  const division = divisions[activeDivision];
+  if (members.length === 0) return null;
 
-  const orderedMembers = [
-    ...division.members.filter((member) => member.role === "Head"),
-    ...division.members.filter((member) => member.role === "Co-Head"),
-    ...division.members.filter(
-      (member) => member.role !== "Head" && member.role !== "Co-Head"
-    ),
-  ];
-
-  const changeDivision = (direction: number) => {
-    setActiveDivision(
+  const move = (direction: number) => {
+    setActiveIndex(
       (current) =>
-        (current + direction + divisions.length) % divisions.length
-    );
-    setActiveMember(0);
-    setTouchStart(null);
-  };
-
-  const changeMember = (direction: number) => {
-    setActiveMember(
-      (current) =>
-        (current + direction + orderedMembers.length) %
-        orderedMembers.length
+        (current + direction + members.length) % members.length
     );
   };
 
   const handleTouchEnd = (endX: number) => {
-    if (touchStart === null) return;
+    if (touchStart.current === null) return;
 
-    const difference = touchStart - endX;
+    const distance = touchStart.current - endX;
 
-    if (Math.abs(difference) > 45) {
-      changeMember(difference > 0 ? 1 : -1);
+    if (Math.abs(distance) > 45) {
+      move(distance > 0 ? 1 : -1);
     }
 
-    setTouchStart(null);
+    touchStart.current = null;
   };
 
-  const currentMember = orderedMembers[activeMember];
-
   return (
-    <section className="yf-division-carousel">
-      <div className="yf-division-navigation">
-        <button
-          type="button"
-          onClick={() => changeDivision(-1)}
-          aria-label="Previous division"
-        >
-          &#10094;
-        </button>
-
-        <div className="yf-division-title">
-          <span>
-            {String(activeDivision + 1).padStart(2, "0")}
-          </span>
-          <h3>{division.name}</h3>
-        </div>
-
-        <button
-          type="button"
-          onClick={() => changeDivision(1)}
-          aria-label="Next division"
-        >
-          &#10095;
-        </button>
-      </div>
-
+    <div className="yf-members-swipe-area">
       <div
         className="yf-member-slider"
-        onTouchStart={(event) =>
-          setTouchStart(event.touches[0].clientX)
-        }
+        onTouchStart={(event) => {
+          touchStart.current = event.touches[0].clientX;
+        }}
         onTouchEnd={(event) =>
           handleTouchEnd(event.changedTouches[0].clientX)
         }
-        onTouchCancel={() => setTouchStart(null)}
+        onTouchCancel={() => {
+          touchStart.current = null;
+        }}
       >
-        <div
-          className="yf-member-slide"
-          key={`${division.name}-${activeMember}`}
-        >
-          <MemberCard member={currentMember} />
+        <div className="yf-member-slide" key={activeIndex}>
+          <MemberCard member={members[activeIndex]} />
         </div>
       </div>
 
-      <p className="yf-member-counter">
-        {activeMember + 1} / {orderedMembers.length}
-      </p>
+      {members.length > 1 && (
+        <div className="yf-member-swipe-footer">
+          <span className="yf-member-counter">
+            {String(activeIndex + 1).padStart(2, "0")} /{" "}
+            {String(members.length).padStart(2, "0")}
+          </span>
 
-      <div className="yf-division-indicators">
-        {divisions.map((item, index) => (
-          <button
-            key={item.name}
-            type="button"
-            className={index === activeDivision ? "active" : ""}
-            onClick={() => {
-              setActiveDivision(index);
-              setActiveMember(0);
-              setTouchStart(null);
-            }}
-            aria-label={`Go to ${item.name}`}
-          />
-        ))}
+          <div className="yf-member-dots">
+            {members.map((member, index) => (
+              <button
+                key={member.name}
+                type="button"
+                className={index === activeIndex ? "active" : ""}
+                onClick={() => setActiveIndex(index)}
+                aria-label={`Show ${member.name}`}
+              />
+            ))}
+          </div>
+
+          <span className="yf-swipe-hint">Swipe to explore</span>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function DivisionSection({
+  division,
+  index,
+}: {
+  division: Division;
+  index: number;
+}) {
+  const leaders = division.members.filter(
+    (member) =>
+      member.role === "Head" || member.role === "Co-Head"
+  );
+
+  const members = division.members.filter(
+    (member) =>
+      member.role !== "Head" && member.role !== "Co-Head"
+  );
+
+  return (
+    <section
+      className="yf-division"
+      aria-labelledby={`division-${index}`}
+    >
+      <div className="yf-division-title">
+        <span>{String(index + 1).padStart(2, "0")}</span>
+        <h3 id={`division-${index}`}>{division.name}</h3>
       </div>
+
+      {leaders.length > 0 && (
+        <div className="yf-division-leaders">
+          {leaders.map((leader) => (
+            <MemberCard key={leader.name} member={leader} />
+          ))}
+        </div>
+      )}
+
+      {members.length > 0 && (
+        <div className="yf-division-members">
+          {leaders.length > 0 && (
+            <p className="yf-members-label">Our Members</p>
+          )}
+
+          <MemberSwipe members={members} />
+        </div>
+      )}
     </section>
   );
 }
@@ -242,24 +246,34 @@ function DivisionCarousel() {
 function Team() {
   return (
     <main className="yf-team-page">
-      <section className="yf-team-heading">
+      <header className="yf-team-heading">
         <p>YOUTHFUNDED · OUR TEAMS</p>
         <h1>Meet The Crew</h1>
-      </section>
+      </header>
 
-      <section className="yf-founder-section">
-        <MemberCard member={founder} />
-      </section>
+      <div className="yf-team-content">
+        <section className="yf-founder-section">
+          <MemberCard member={founder} />
+        </section>
 
-      <section className="yf-overall-section">
-        <div className="yf-member-grid yf-overall-grid">
-          {overallHeads.map((member) => (
-            <MemberCard key={member.name} member={member} />
+        <section className="yf-overall-section">
+          <div className="yf-member-grid yf-overall-grid">
+            {overallHeads.map((member) => (
+              <MemberCard key={member.name} member={member} />
+            ))}
+          </div>
+        </section>
+
+        <div className="yf-team-divisions">
+          {divisions.map((division, index) => (
+            <DivisionSection
+              key={division.name}
+              division={division}
+              index={index}
+            />
           ))}
         </div>
-      </section>
-
-      <DivisionCarousel />
+      </div>
     </main>
   );
 }
