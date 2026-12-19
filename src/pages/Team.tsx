@@ -111,19 +111,22 @@ const divisions: Division[] = [
 ];
 
 function MemberCard({ member }: { member: Member }) {
-  const isFoundingLeader =
-    member.role === "Founder" || member.role === "Co-Founder";
+  const isMainTeam =
+    member.role === "Founder" || member.role === "Overall Head";
 
   return (
     <article
       className={
-        isFoundingLeader
-          ? "yf-member-card yf-member-card--founder"
+        isMainTeam
+          ? "yf-member-card yf-member-card--main-team"
           : "yf-member-card"
       }
       style={
-        isFoundingLeader
-          ? { borderTop: "3px solid #c5a15b" }
+        isMainTeam
+          ? {
+              borderTop: "3px solid #c5a15b",
+              boxShadow: "0 8px 28px rgba(197, 161, 91, 0.10)",
+            }
           : undefined
       }
     >
@@ -132,27 +135,6 @@ function MemberCard({ member }: { member: Member }) {
       </div>
 
       <div className="yf-member-info">
-        {isFoundingLeader && (
-          <span
-            style={{
-              display: "inline-block",
-              marginBottom: "9px",
-              padding: "5px 11px",
-              border: "1px solid rgba(197, 161, 91, 0.45)",
-              borderRadius: "30px",
-              background: "rgba(197, 161, 91, 0.12)",
-              color: "#98743b",
-              fontSize: "9px",
-              fontWeight: 800,
-              letterSpacing: "1.4px",
-              lineHeight: 1.4,
-              textTransform: "uppercase",
-            }}
-          >
-            {member.role}
-          </span>
-        )}
-
         <h3>{member.name}</h3>
         <p>{member.role}</p>
       </div>
