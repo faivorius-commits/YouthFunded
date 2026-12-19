@@ -181,7 +181,7 @@ Bundle 2 (1 T-Shirt + 2 Notebooks) — Rp155.000<br /> </p>
 
               <div>
                 <strong>Contact Person</strong>
-                <p>Kristy</p>
+                <p>Kristy H. (click link below) </p>
               </div>
             </div>
 
