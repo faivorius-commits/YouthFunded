@@ -6464,99 +6464,302 @@ transform: none;
   }
 }
 
-/* ================================
-   TEAM SECTION
-================================ */
+/* ========================================
+   YOUTHFUNDED TEAM PAGE
+======================================== */
 
-.yf-team-section {
+.yf-team-page {
   position: relative;
   width: 100%;
+  min-height: 100vh;
+  padding-bottom: 80px;
   overflow: hidden;
-  background:
-    linear-gradient(
-      135deg,
-      #f8f5ff 0%,
-      #eee8ff 35%,
-      #f5edff 65%,
-      #fff7f0 100%
-    );
+  background: linear-gradient(
+    135deg,
+    #f8f5ff 0%,
+    #eee8ff 35%,
+    #f5edff 65%,
+    #fff7f0 100%
+  );
 }
 
-/* ================================
-   DIVISION CAROUSEL
-================================ */
-
-.yf-division-carousel {
-  position: relative;
-  width: 100%;
-  max-width: 100%;
-  padding: 24px 6%;
+.yf-team-content {
+  width: min(1080px, 88%);
   margin: 0 auto;
-  box-sizing: border-box;
 }
 
-/* ================================
-   DIVISION NAVIGATION
-================================ */
+/* ========================================
+   FOUNDER & OVERALL HEADS
+======================================== */
 
-.yf-division-navigation {
+.yf-founder-section {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 48px;
+}
+
+.yf-founder-section .yf-member-card {
   width: 100%;
+  max-width: 280px;
+}
+
+.yf-overall-section {
+  margin-bottom: 64px;
+}
+
+.yf-overall-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: center;
+  gap: 24px;
+}
+
+.yf-overall-grid .yf-member-card {
+  width: 100%;
+  max-width: 280px;
+}
+
+/* ========================================
+   DIVISION SECTIONS
+======================================== */
+
+.yf-team-divisions {
+  width: 100%;
+}
+
+.yf-division {
+  width: 100%;
+  padding: 42px 0;
+  border-top: 1px solid rgba(38, 54, 74, 0.16);
+}
+
+.yf-division-title {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  margin: 0 auto 28px;
+  gap: 14px;
+  margin-bottom: 28px;
 }
 
-.yf-division-navigation > button {
+.yf-division-title > span {
+  display: grid;
   flex: 0 0 40px;
   width: 40px;
   height: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  border: none;
-  background: transparent;
-  cursor: pointer;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--yf-lime, #d7d773);
+  color: #26364a;
+  font-size: 12px;
+  font-weight: 800;
 }
 
-.yf-division-navigation .yf-division-title {
-  flex: 1;
+.yf-division-title h3 {
   margin: 0;
-  text-align: center;
+  font-family: "Fredoka", sans-serif;
+  font-size: clamp(22px, 3vw, 29px);
+  font-weight: 600;
 }
 
-/* ================================
-   MEMBER SWIPE
-================================ */
+/* ========================================
+   DIVISION LEADERS
+======================================== */
+
+.yf-division-leaders {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 34px;
+}
+
+.yf-division-leaders .yf-member-card {
+  width: 100%;
+  max-width: 260px;
+}
+
+/* ========================================
+   MEMBERS SWIPE
+======================================== */
+
+.yf-division-members {
+  width: 100%;
+}
+
+.yf-members-label {
+  margin: 0 0 18px;
+  color: #657383;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.yf-members-swipe-area {
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+}
 
 .yf-member-slider {
-  width: 100%;
   display: flex;
+  width: 100%;
   justify-content: center;
   overflow: hidden;
   touch-action: pan-y;
 }
 
 .yf-member-slide {
+  display: flex;
   width: 100%;
   min-width: 0;
-  display: flex;
   justify-content: center;
+  animation: yf-member-enter 0.3s ease;
 }
 
-/* ================================
+.yf-member-slide .yf-member-card {
+  width: 100%;
+  max-width: 280px;
+}
+
+.yf-member-swipe-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.yf-member-counter {
+  color: #657383;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.yf-member-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.yf-member-dots button {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(38, 54, 74, 0.22);
+  cursor: pointer;
+  transition: width 0.2s ease, background 0.2s ease;
+}
+
+.yf-member-dots button.active {
+  width: 21px;
+  border-radius: 10px;
+  background: #657b55;
+}
+
+.yf-swipe-hint {
+  color: #89909a;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+
+/* ========================================
+   ANIMATION
+======================================== */
+
+@keyframes yf-member-enter {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ========================================
    RESPONSIVE
-================================ */
+======================================== */
 
 @media (max-width: 760px) {
-  .yf-division-carousel {
-    padding-left: 5%;
-    padding-right: 5%;
+  .yf-team-page {
+    padding-bottom: 55px;
   }
 
-  .yf-division-navigation {
-    gap: 12px;
+  .yf-team-content {
+    width: 88%;
+  }
+
+  .yf-founder-section {
+    margin-bottom: 40px;
+  }
+
+  .yf-overall-section {
+    margin-bottom: 42px;
+  }
+
+  .yf-overall-grid {
+    gap: 14px;
+  }
+
+  .yf-division {
+    padding: 30px 0;
+  }
+
+  .yf-division-title {
+    margin-bottom: 22px;
+  }
+
+  .yf-division-leaders {
+    gap: 16px;
+    margin-bottom: 26px;
+  }
+
+  .yf-division-leaders .yf-member-card {
+    max-width: 260px;
+  }
+
+  .yf-members-swipe-area {
+    max-width: 300px;
+  }
+
+  .yf-member-slide .yf-member-card {
+    max-width: 260px;
   }
 }
+
+@media (max-width: 480px) {
+  .yf-overall-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .yf-overall-grid .yf-member-card {
+    max-width: 260px;
+  }
+
+  .yf-division-title h3 {
+    font-size: 23px;
+  }
+
+  .yf-member-swipe-footer {
+    gap: 10px;
+  }
+
+  .yf-swipe-hint {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yf-member-slide {
+    animation: none;
+  }
+}
+
