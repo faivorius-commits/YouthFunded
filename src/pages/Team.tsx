@@ -111,13 +111,48 @@ const divisions: Division[] = [
 ];
 
 function MemberCard({ member }: { member: Member }) {
+  const isFoundingLeader =
+    member.role === "Founder" || member.role === "Co-Founder";
+
   return (
-    <article className="yf-member-card">
+    <article
+      className={
+        isFoundingLeader
+          ? "yf-member-card yf-member-card--founder"
+          : "yf-member-card"
+      }
+      style={
+        isFoundingLeader
+          ? { borderTop: "3px solid #c5a15b" }
+          : undefined
+      }
+    >
       <div className="yf-member-photo">
         <img src={member.image} alt={member.name} loading="lazy" />
       </div>
 
       <div className="yf-member-info">
+        {isFoundingLeader && (
+          <span
+            style={{
+              display: "inline-block",
+              marginBottom: "9px",
+              padding: "5px 11px",
+              border: "1px solid rgba(197, 161, 91, 0.45)",
+              borderRadius: "30px",
+              background: "rgba(197, 161, 91, 0.12)",
+              color: "#98743b",
+              fontSize: "9px",
+              fontWeight: 800,
+              letterSpacing: "1.4px",
+              lineHeight: 1.4,
+              textTransform: "uppercase",
+            }}
+          >
+            {member.role}
+          </span>
+        )}
+
         <h3>{member.name}</h3>
         <p>{member.role}</p>
       </div>
@@ -248,16 +283,17 @@ function Team() {
     <main className="yf-team-page">
       <header className="yf-team-heading">
         <p
-  style={{
-    fontSize: 10,
-    fontWeight: 800,
-    letterSpacing: "1.5px",
-    textTransform: "uppercase",
-    margin: "0 0 12px",
-  }}
->
-  YOUTHFUNDED · OUR TEAMS
-</p>
+          style={{
+            fontSize: 10,
+            fontWeight: 800,
+            letterSpacing: "1.5px",
+            textTransform: "uppercase",
+            margin: "0 0 12px",
+          }}
+        >
+          YOUTHFUNDED · OUR TEAMS
+        </p>
+
         <h1>Meet The Crew</h1>
       </header>
 
