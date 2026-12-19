@@ -6463,3 +6463,45 @@ transform: none;
     border-right: 0;
   }
 }
+/* YouthFunded Team Gallery Layout */
+
+.yf-team-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  align-items: start;
+}
+
+.yf-team-gallery .yf-member-card {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+}
+
+.yf-team-gallery .yf-member-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.yf-team-gallery .yf-member-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Keep existing typography unchanged */
+
+@media (max-width: 760px) {
+  .yf-team-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .yf-team-gallery .yf-member-card {
+    width: 100%;
+  }
+}
