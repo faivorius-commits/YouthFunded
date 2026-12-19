@@ -247,7 +247,17 @@ function Team() {
   return (
     <main className="yf-team-page">
       <header className="yf-team-heading">
-        <p>YOUTHFUNDED · OUR TEAMS</p>
+        <p
+  style={{
+    fontSize: 10,
+    fontWeight: 800,
+    letterSpacing: "1.5px",
+    textTransform: "uppercase",
+    margin: "0 0 12px",
+  }}
+>
+  YOUTHFUNDED · OUR TEAMS
+</p>
         <h1>Meet The Crew</h1>
       </header>
 
