@@ -34,266 +34,78 @@ const divisions: Division[] = [
   {
     name: "Creative",
     members: [
-      {
-        name: "Marcia Amberlyn",
-        role: "Head",
-        image: "/images/marcia.jpg",
-      },
-      {
-        name: "Taneisha Kaniel Ang",
-        role: "Co-Head",
-        image: "/images/taneisha.jpg",
-      },
-      {
-        name: "Sarah Juliette Sie Tjandra",
-        role: "Member",
-        image: "/images/sarah.jpg",
-      },
-      {
-        name: "Gwynne Calia Tan",
-        role: "Member",
-        image: "/images/gwynne.jpg",
-      },
-      {
-        name: "Lauryn Suganda",
-        role: "Member",
-        image: "/images/lauryn.jpg",
-      },
-      {
-        name: "Andrea Aiko Annabelle",
-        role: "Member",
-        image: "/images/andrea.jpg",
-      },
-      {
-        name: "Malika Shafira Ricko",
-        role: "Member",
-        image: "/images/malika.jpg",
-      },
-      {
-        name: "Cresentia Kelyn",
-        role: "Member",
-        image: "/images/cresentia.jpg",
-      },
-      {
-        name: "Patricia Renata Santana",
-        role: "Member",
-        image: "/images/patricia.jpg",
-      },
-      {
-        name: "Stevanie Elaine Suwardi",
-        role: "Member",
-        image: "/images/stevanie.jpg",
-      },
-      {
-        name: "Nathania Olivia Setiawan",
-        role: "Member",
-        image: "/images/nathania.jpg",
-      },
-      {
-        name: "Celine Valerie",
-        role: "Member",
-        image: "/images/celine.jpg",
-      },
-      {
-        name: "Naureen Aisha Rinaldi",
-        role: "Member",
-        image: "/images/naureen.jpg",
-      },
+      { name: "Marcia Amberlyn", role: "Head", image: "/images/marcia.jpg" },
+      { name: "Taneisha Kaniel Ang", role: "Co-Head", image: "/images/taneisha.jpg" },
+      { name: "Sarah Juliette Sie Tjandra", role: "Member", image: "/images/sarah.jpg" },
+      { name: "Gwynne Calia Tan", role: "Member", image: "/images/gwynne.jpg" },
+      { name: "Lauryn Suganda", role: "Member", image: "/images/lauryn.jpg" },
+      { name: "Andrea Aiko Annabelle", role: "Member", image: "/images/andrea.jpg" },
+      { name: "Malika Shafira Ricko", role: "Member", image: "/images/malika.jpg" },
+      { name: "Cresentia Kelyn", role: "Member", image: "/images/cresentia.jpg" },
+      { name: "Patricia Renata Santana", role: "Member", image: "/images/patricia.jpg" },
+      { name: "Stevanie Elaine Suwardi", role: "Member", image: "/images/stevanie.jpg" },
+      { name: "Nathania Olivia Setiawan", role: "Member", image: "/images/nathania.jpg" },
+      { name: "Celine Valerie", role: "Member", image: "/images/celine.jpg" },
+      { name: "Naureen Aisha Rinaldi", role: "Member", image: "/images/naureen.jpg" },
     ],
   },
   {
     name: "Academics",
     members: [
-      {
-        name: "Alliyah Paelongan",
-        role: "Head",
-        image: "/images/alliyah.jpg",
-      },
-      {
-        name: "Franzeska Dominique Gresia Srikandi",
-        role: "Co-Head",
-        image: "/images/franzeska.jpg",
-      },
-      {
-        name: "Vanessa Priyono",
-        role: "Member",
-        image: "/images/vanessa.jpg",
-      },
-      {
-        name: "Bianca Hendrata",
-        role: "Member",
-        image: "/images/bianca.jpg",
-      },
-      {
-        name: "Nadeline Sutandjati",
-        role: "Member",
-        image: "/images/nadeline.jpg",
-      },
-      {
-        name: "Elizabeth Michelle Tanuwijaya",
-        role: "Member",
-        image: "/images/elizabeth.jpg",
-      },
-      {
-        name: "Kenneth Adrian Sudjono",
-        role: "Member",
-        image: "/images/kenneth.jpg",
-      },
-      {
-        name: "Regina Sayo Randa Nirmala",
-        role: "Member",
-        image: "/images/regina.jpg",
-      },
-      {
-        name: "Darren Harold Tjandra",
-        role: "Member",
-        image: "/images/darren.jpg",
-      },
-      {
-        name: "Syalomita Annabelle Aditya",
-        role: "Member",
-        image: "/images/syalomita.jpg",
-      },
-      {
-        name: "Qur'ane Chelseameida Sofia",
-        role: "Member",
-        image: "/images/qur'ane.jpg",
-      },
-      {
-        name: "Rayyan Othman Haniyoto",
-        role: "Member",
-        image: "/images/rayyan.jpg",
-      },
+      { name: "Alliyah Paelongan", role: "Head", image: "/images/alliyah.jpg" },
+      { name: "Franzeska Dominique Gresia Srikandi", role: "Co-Head", image: "/images/franzeska.jpg" },
+      { name: "Vanessa Priyono", role: "Member", image: "/images/vanessa.jpg" },
+      { name: "Bianca Hendrata", role: "Member", image: "/images/bianca.jpg" },
+      { name: "Nadeline Sutandjati", role: "Member", image: "/images/nadeline.jpg" },
+      { name: "Elizabeth Michelle Tanuwijaya", role: "Member", image: "/images/elizabeth.jpg" },
+      { name: "Kenneth Adrian Sudjono", role: "Member", image: "/images/kenneth.jpg" },
+      { name: "Regina Sayo Randa Nirmala", role: "Member", image: "/images/regina.jpg" },
+      { name: "Darren Harold Tjandra", role: "Member", image: "/images/darren.jpg" },
+      { name: "Syalomita Annabelle Aditya", role: "Member", image: "/images/syalomita.jpg" },
+      { name: "Qur'ane Chelseameida Sofia", role: "Member", image: "/images/qur'ane.jpg" },
+      { name: "Rayyan Othman Haniyoto", role: "Member", image: "/images/rayyan.jpg" },
     ],
   },
   {
     name: "Media & Communications",
     members: [
-      {
-        name: "Belinda Ariella Hou",
-        role: "Head",
-        image: "/images/belinda.jpg",
-      },
-      {
-        name: "Grace Thalia Avalee",
-        role: "Member",
-        image: "/images/grace.jpg",
-      },
-      {
-        name: "Jessica Colleen Indradjajae",
-        role: "Member",
-        image: "/images/jessica.jpg",
-      },
-      {
-        name: "Elizabeth Sarah Albina Fernandez Lamury",
-        role: "Member",
-        image: "/images/elizaebeth.jpg",
-      },
-      {
-        name: "Nadine Tanu Utomo",
-        role: "Member",
-        image: "/images/nadine.jpg",
-      },
-      {
-        name: "Faira Raissa Atheefa",
-        role: "Member",
-        image: "/images/faira.jpg",
-      },
-      {
-        name: "Chen Zhi Xuan (Emilia)",
-        role: "Member",
-        image: "/images/chen.jpg",
-      },
-      {
-        name: "Louise Tiffany Hartanto",
-        role: "Member",
-        image: "/images/louise.jpg",
-      },
+      { name: "Belinda Ariella Hou", role: "Head", image: "/images/belinda.jpg" },
+      { name: "Grace Thalia Avalee", role: "Member", image: "/images/grace.jpg" },
+      { name: "Jessica Colleen Indradjajae", role: "Member", image: "/images/jessica.jpg" },
+      { name: "Elizabeth Sarah Albina Fernandez Lamury", role: "Member", image: "/images/elizaebeth.jpg" },
+      { name: "Nadine Tanu Utomo", role: "Member", image: "/images/nadine.jpg" },
+      { name: "Faira Raissa Atheefa", role: "Member", image: "/images/faira.jpg" },
+      { name: "Chen Zhi Xuan (Emilia)", role: "Member", image: "/images/chen.jpg" },
+      { name: "Louise Tiffany Hartanto", role: "Member", image: "/images/louise.jpg" },
     ],
   },
   {
     name: "Events",
     members: [
-      {
-        name: "Priscila Langit Kuncoro",
-        role: "Head",
-        image: "/images/priscila.jpg",
-      },
-      {
-        name: "Leonetta Jocelyn Akimi",
-        role: "Member",
-        image: "/images/leonetta.jpg",
-      },
-      {
-        name: "Kezia Aurelia Wijaya",
-        role: "Member",
-        image: "/images/kezia.jpg",
-      },
-      {
-        name: "Josevin Anastasya Tanuwijaya",
-        role: "Member",
-        image: "/images/josevin.jpg",
-      },
-      {
-        name: "Fiona Michelle Setiawan",
-        role: "Member",
-        image: "/images/fiona.jpg",
-      },
-      {
-        name: "Irene Huelva Yang",
-        role: "Member",
-        image: "/images/irene.jpg",
-      },
-      {
-        name: "Leticia Mary Gunawan",
-        role: "Member",
-        image: "/images/leticia.jpg",
-      },
+      { name: "Priscila Langit Kuncoro", role: "Head", image: "/images/priscila.jpg" },
+      { name: "Leonetta Jocelyn Akimi", role: "Member", image: "/images/leonetta.jpg" },
+      { name: "Kezia Aurelia Wijaya", role: "Member", image: "/images/kezia.jpg" },
+      { name: "Josevin Anastasya Tanuwijaya", role: "Member", image: "/images/josevin.jpg" },
+      { name: "Fiona Michelle Setiawan", role: "Member", image: "/images/fiona.jpg" },
+      { name: "Irene Huelva Yang", role: "Member", image: "/images/irene.jpg" },
+      { name: "Leticia Mary Gunawan", role: "Member", image: "/images/leticia.jpg" },
     ],
   },
   {
     name: "Fundraising",
     members: [
-      {
-        name: "Kristy Helgarani Simangunsong",
-        role: "Head",
-        image: "/images/kristy.jpg",
-      },
-      {
-        name: "Charlene Angel",
-        role: "Member",
-        image: "/images/charlene.jpg",
-      },
-      {
-        name: "Eugenia Keiko Wijaya",
-        role: "Member",
-        image: "/images/eugenia.jpg",
-      },
-      {
-        name: "Ravel Dakari Nararya",
-        role: "Member",
-        image: "/images/ravel.jpg",
-      },
-      {
-        name: "Nikita Susanto",
-        role: "Member",
-        image: "/images/nikita.jpg",
-      },
+      { name: "Kristy Helgarani Simangunsong", role: "Head", image: "/images/kristy.jpg" },
+      { name: "Charlene Angel", role: "Member", image: "/images/charlene.jpg" },
+      { name: "Eugenia Keiko Wijaya", role: "Member", image: "/images/eugenia.jpg" },
+      { name: "Ravel Dakari Nararya", role: "Member", image: "/images/ravel.jpg" },
+      { name: "Nikita Susanto", role: "Member", image: "/images/nikita.jpg" },
     ],
   },
   {
     name: "Technology",
     members: [
-      {
-        name: "Ainiya Faida Haura",
-        role: "Member",
-        image: "/images/ainiya.jpg",
-      },
-      {
-        name: "Avenessha Maria",
-        role: "Member",
-        image: "/images/avenessha.jpg",
-      },
+      { name: "Ainiya Faida Haura", role: "Member", image: "/images/ainiya.jpg" },
+      { name: "Avenessha Maria", role: "Member", image: "/images/avenessha.jpg" },
     ],
   },
 ];
@@ -324,8 +136,7 @@ function DivisionCarousel() {
     ...division.members.filter((member) => member.role === "Head"),
     ...division.members.filter((member) => member.role === "Co-Head"),
     ...division.members.filter(
-      (member) =>
-        member.role !== "Head" && member.role !== "Co-Head"
+      (member) => member.role !== "Head" && member.role !== "Co-Head"
     ),
   ];
 
@@ -334,8 +145,8 @@ function DivisionCarousel() {
       (current) =>
         (current + direction + divisions.length) % divisions.length
     );
-
     setActiveMember(0);
+    setTouchStart(null);
   };
 
   const changeMember = (direction: number) => {
@@ -395,31 +206,14 @@ function DivisionCarousel() {
         onTouchEnd={(event) =>
           handleTouchEnd(event.changedTouches[0].clientX)
         }
+        onTouchCancel={() => setTouchStart(null)}
       >
-        <button
-          type="button"
-          className="yf-member-arrow"
-          onClick={() => changeMember(-1)}
-          aria-label="Previous member"
-        >
-          &#10094;
-        </button>
-
         <div
           className="yf-member-slide"
           key={`${division.name}-${activeMember}`}
         >
           <MemberCard member={currentMember} />
         </div>
-
-        <button
-          type="button"
-          className="yf-member-arrow"
-          onClick={() => changeMember(1)}
-          aria-label="Next member"
-        >
-          &#10095;
-        </button>
       </div>
 
       <p className="yf-member-counter">
@@ -431,12 +225,11 @@ function DivisionCarousel() {
           <button
             key={item.name}
             type="button"
-            className={
-              index === activeDivision ? "active" : ""
-            }
+            className={index === activeDivision ? "active" : ""}
             onClick={() => {
               setActiveDivision(index);
               setActiveMember(0);
+              setTouchStart(null);
             }}
             aria-label={`Go to ${item.name}`}
           />
@@ -461,10 +254,7 @@ function Team() {
       <section className="yf-overall-section">
         <div className="yf-member-grid yf-overall-grid">
           {overallHeads.map((member) => (
-            <MemberCard
-              key={member.name}
-              member={member}
-            />
+            <MemberCard key={member.name} member={member} />
           ))}
         </div>
       </section>
