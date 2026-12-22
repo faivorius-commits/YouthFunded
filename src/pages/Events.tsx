@@ -50,7 +50,7 @@ return (
       </div>
       <a
         className="event-read-more"
-        href="/events/WWFxYouthFunded-Partnership-Review-22/12/26"  >
+        href="/events/WWFxYouthFunded-Partnership-Review-22-12-26" >
         Read More <span aria-hidden="true">↗</span>
       </a>
     </div>
