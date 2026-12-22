@@ -70,6 +70,13 @@ const eventMedia: Record<string, EventMedia> = {
       ),
   },
 
+  "WWFxYouthFunded-Partnership-Review-22/12/26": {
+    photos: Array.from(
+      { length: 3 },
+      (_, index) => `/event6-doc${index + 1}.jpg`
+    ),
+  },
+  
   /*
    * Contoh event lain:
    *
