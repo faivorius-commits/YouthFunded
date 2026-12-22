@@ -11,6 +11,20 @@ export type YouthFundedEvent = {
 
 export const events: YouthFundedEvent[] = [
   {
+  slug: "WWFxYouthFunded-Partnership-Review-22-12-26",
+  title: "WWF X YouthFunded Partnership Review Meeting",
+  image: "/event-wwf-review.jpg",
+  date: "December 22, 2026",
+  place: "WWF Jakarta Office",
+  description:
+    "A collaborative review meeting between YouthFunded and WWF to discuss the progress of their ongoing partnership and align on future initiatives.",
+  details: [
+    "YouthFunded and WWF held a partnership review meeting to evaluate ongoing project developments and progress.",
+    "The meeting provided an opportunity to exchange updates, discuss current initiatives, and review areas for improvement.",
+    "Both teams discussed the next steps and future plans to strengthen their collaboration in supporting wildlife conservation and environmental awareness.",
+  ],
+},
+  {
     slug: "wwf-youthfunded",
     title: "WWF X YouthFunded X Chicco Jerikho",
     image: "/event1-doc1.jpg",
