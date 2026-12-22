@@ -36,6 +36,26 @@ return (
   {/* Featured Event Card */}
   <section className="events-carousel">
 
+      <article className="event-card">
+    <img src="/event6-doc1.jpg"
+      alt="Partnership Meeting"
+    /> <div className="event-content">
+      <h3>WWF × YouthFunded Partnership Review</h3>
+      <p> A collaborative review meeting with WWF to discuss project progress, share updates, and coordinate the next steps in our wildlife conservation initiatives. </p>
+      <div className="event-meta">
+        <p> <strong>Date:</strong> December 22, 2026 </p>
+        <p>
+          <strong>Place:</strong> WWF Jakarta Office
+        </p>
+      </div>
+      <a
+        className="event-read-more"
+        href="/events/WWFxYouthFunded-Partnership-Review-22/12/26"  >
+        Read More <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </article>
+
   <article className="event-card">
     <img src="/event5-doc1.jpg"
       alt="YouthFunded Merchandise"
