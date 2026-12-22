@@ -13,7 +13,7 @@ export const events: YouthFundedEvent[] = [
   {
   slug: "WWFxYouthFunded-Partnership-Review-22-12-26",
   title: "WWF X YouthFunded Partnership Review Meeting",
-  image: "/event-wwf-review.jpg",
+  image: "/event6-doc1.jpg",
   date: "December 22, 2026",
   place: "WWF Jakarta Office",
   description:
